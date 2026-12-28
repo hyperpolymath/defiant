@@ -32,5 +32,5 @@ permissions:
 
 jobs:
   hypatia:
-    uses: hyperpolymath/standards/.github/workflows/hypatia-scan-reusable.yml@b77c53c85e5734756a793497845735485c9dc933
+    uses: metadatastician/standards/.github/workflows/hypatia-scan-reusable.yml@28b9338f9591bd074ef7e1348e8f68555c37d406
     secrets: inherit
